@@ -67,6 +67,12 @@ Elvora is a control plane, an agent, a CLI and a menu-bar app that turn fleets o
 - **Licence:** INR 19,942 per enrolled Mac per year incl. 18% GST in India (about US$201 excl. tax outside India). [Buy](https://zyvor.dev/buy#elvora) or start the free 30-day trial above. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev.
 - Plain-language terms: [LICENSING.md](LICENSING.md). Multi-Mac invoices: [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
+## Uninstall
+
+Quit Elvora, then delete `Elvora.app` from Applications (or `brew uninstall --cask elvora`). In single-Mac mode the server runs as a child process of the app, not as a launchd agent, so quitting stops it and nothing else is left running.
+
+Deleting the app keeps your data. To erase it, also delete `~/Library/Application Support/Elvora/`: the local server's state and secrets, and a licence key if you stored one (`licence.key`). If you used the setup helper to enroll this Mac as an agent, its secret is in `/Library/Application Support/Elvora/agent.secret`. If you also installed the command-line tools by hand, remove `elvora-agent` and `elvoractl` from `/usr/local/bin` and `elvora-fluxvm-runner` from `/usr/local/libexec`, as in [Install](docs/INSTALL.md).
+
 ## Documentation
 
 - [Website](https://zyvorai.github.io/elvora/)
