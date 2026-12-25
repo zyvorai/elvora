@@ -50,12 +50,6 @@ FluxVM on the Mac should be 0.4.18 or later for `macos-vm` workloads ([install g
 
 > **Status: developer preview.** Production-shaped control plane and agent, **not** yet a hardened multi-tenant security boundary. Read [SECURITY.md](SECURITY.md) before deploying outside a trusted environment.
 
-## Trial and licence
-
-- The app runs without a key. For a free 30-day trial key, email sales@zyvor.dev. No data is lost when it ends; after the trial, up to 3 devices are free for your own internal operations, production included, under the [Free Use Addendum](FREE-USE-ADDENDUM.md); any other continued use needs a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md).
-- **Licence:** INR 19,942 per enrolled Mac per year incl. 18% GST in India (about US$201 excl. tax outside India). [Buy](https://zyvor.dev/buy#elvora) or start the free 30-day trial above. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev.
-- Plain-language terms: [LICENSING.md](LICENSING.md). Multi-Mac invoices: [sales@zyvor.dev](mailto:sales@zyvor.dev).
-
 ## Uninstall
 
 Quit Elvora, then delete `Elvora.app` from Applications (or `brew uninstall --cask elvora`). In single-Mac mode the server runs as a child process of the app, not as a launchd agent, so quitting stops it and nothing else is left running.
@@ -74,8 +68,14 @@ The Elvora source code is private. This repository holds the website, documentat
 
 The website and documentation are Copyright 2026 Zyvor AI Labs ([LICENSE](LICENSE)).
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Elvora Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends. Plain-language terms: [LICENSING.md](LICENSING.md).
