@@ -9,6 +9,8 @@
 
 </div>
 
+<p align="center"><b>Turn a shelf of Macs into one schedulable cloud.</b></p>
+
 Elvora is a control plane, an agent, a CLI and a menu-bar app that turn fleets of Mac mini and Mac Studio systems into schedulable infrastructure for Xcode CI, native Apple Silicon AI, dedicated developer machines, automation and macOS VM orchestration (FluxVM).
 
 <picture>
@@ -36,19 +38,82 @@ Or download the DMG and its `.sha256` from the [latest release](https://github.c
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Fleet** | A native agent reports Apple chip, memory, OS, Xcode, IP and capabilities; the control plane keeps the inventory live. Labels such as `site=pune`, `pool=ios-ci`, `tier=m4-pro`. |
-| **Scheduler that explains itself** | Filters on available memory, chip, GPU family and labels; an explainable score from free memory and utilization; priority queueing with automatic rescheduling. One active workload per Mac. |
-| **Four kinds of work** | `bare-metal`, `xcode-ci`, `mlx-ai` and `macos-vm` (a pluggable FluxVM or Virtualization.framework adapter), with runtime deadlines, bounded output capture, native exit codes and real cancellation. |
-| **Maintenance** | Reservations, maintenance windows, drain and resume, and an auditable queue of node actions. |
-| **Security and control** | HMAC-SHA256 signed assignments with expiry, node binding and a nonce; separate agent and operator credentials with optional viewer and admin RBAC tokens; audit trail. |
-| **Operations** | `/healthz`, `/readyz`, Prometheus-compatible `/metrics`, a Docker image, a launchd agent example. |
-| **Menu-bar app** | Shows control-plane status from `ELVORA_SERVER` and `ELVORA_API_TOKEN`. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Fleet**
+
+A native agent reports Apple chip, memory, OS, Xcode, IP and capabilities; the control plane keeps the inventory live. Labels such as `site=pune`, `pool=ios-ci`, `tier=m4-pro`.
+
+</td>
+<td width="33%" valign="top">
+
+**Scheduler that explains itself**
+
+Filters on available memory, chip, GPU family and labels; an explainable score from free memory and utilization; priority queueing with automatic rescheduling. One active workload per Mac.
+
+</td>
+<td width="33%" valign="top">
+
+**Four kinds of work**
+
+`bare-metal`, `xcode-ci`, `mlx-ai` and `macos-vm` (a pluggable FluxVM or Virtualization.framework adapter), with runtime deadlines, bounded output capture, native exit codes and real cancellation.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Maintenance**
+
+Reservations, maintenance windows, drain and resume, and an auditable queue of node actions.
+
+</td>
+<td width="33%" valign="top">
+
+**Security and control**
+
+HMAC-SHA256 signed assignments with expiry, node binding and a nonce; separate agent and operator credentials with optional viewer and admin RBAC tokens; audit trail.
+
+</td>
+<td width="33%" valign="top">
+
+**Operations**
+
+`/healthz`, `/readyz`, Prometheus-compatible `/metrics`, a Docker image, a launchd agent example.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Menu-bar app**
+
+Shows control-plane status from `ELVORA_SERVER` and `ELVORA_API_TOKEN`.
+
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 FluxVM on the Mac should be 0.4.18 or later for `macos-vm` workloads ([install guide](docs/INSTALL.md)).
 
 > **Status: developer preview.** Production-shaped control plane and agent, **not** yet a hardened multi-tenant security boundary. Read [SECURITY.md](SECURITY.md) before deploying outside a trusted environment.
+
+## How it works
+
+```mermaid
+flowchart LR
+  O["elvoractl, web console,<br/>menu-bar app"] --> S["elvora-server<br/>inventory, queue, scheduler"]
+  S -- signed assignment --> A["elvora-agent<br/>on each Mac"]
+  A -- inventory and results --> S
+  A --> W["bare-metal, xcode-ci, mlx-ai"]
+  A --> V["macos-vm<br/>FluxVM or Virtualization.framework"]
+```
+
+Setup: [Install guide](docs/INSTALL.md).
 
 ## Uninstall
 
