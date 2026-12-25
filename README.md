@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/elvora-banner-dark.png">
-  <img src="docs/social/elvora-banner-light.png" width="840" alt="Elvora: schedule work across your Macs. Xcode CI, MLX, virtual machines and automation.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Elvora: schedule work across your Macs. Xcode CI, MLX, virtual machines and automation.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/elvora?label=release&color=0071e3)](https://github.com/zyvorai/elvora/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
