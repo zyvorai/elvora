@@ -1,8 +1,10 @@
 # Licensing in plain words
 
+> **Free, with no order** ([Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 *This page is guidance. [LICENSE](LICENSE) covers website and documentation wording in public materials. It is not legal advice.*
 
-Elvora is **not free to use**. Published builds (control plane, agent, CLI, menu-bar app or FluxVM runner) require a commercial licence from Zyvor AI Labs.
+Elvora is **not free to use**. Published builds (control plane, agent, CLI, menu-bar app or FluxVM runner) require a commercial licence beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) from Zyvor AI Labs.
 
 ## Price
 
