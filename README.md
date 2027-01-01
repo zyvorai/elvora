@@ -131,7 +131,7 @@ Deleting the app keeps your data. To erase it, also delete `~/Library/Applicatio
 
 The Elvora source code is private. This repository holds the website, documentation and downloadable builds.
 
-The website and documentation are Copyright 2026 Zyvor AI Labs ([LICENSE](LICENSE)).
+The website and documentation are Copyright 2027 Zyvor AI Labs ([LICENSE](LICENSE)).
 
 ## Licence
 

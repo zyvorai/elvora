@@ -37,4 +37,4 @@ Short evaluations for labs and proofs of concept are available on request via sa
 
 ## Website and documentation
 
-The website and documentation are Copyright 2026 Zyvor AI Labs, all rights reserved.
+The website and documentation are Copyright 2027 Zyvor AI Labs, all rights reserved.
